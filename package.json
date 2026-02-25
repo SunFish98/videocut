@@ -1,0 +1,16 @@
+{
+  "name": "videocut",
+  "version": "1.0.0",
+  "description": "Video recording tool with PPT presentation, screen capture, and camera overlay",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "postinstall": "node scripts/postinstall.js"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^4.0.379"
+  },
+  "devDependencies": {
+    "electron": "^28.1.0"
+  }
+}
